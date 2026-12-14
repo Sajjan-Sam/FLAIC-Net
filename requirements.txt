@@ -1,0 +1,7 @@
+# Versions used for the paper experiments (Python 3.12, CUDA 11.8).
+# Other recent versions should work; install the torch build that matches your CUDA.
+torch==2.7.1
+torchvision==0.22.1
+numpy==2.2.6
+opencv-python==4.11.0.86
+lpips==0.1.4
