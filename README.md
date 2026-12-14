@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 The package versions in `requirements.txt` match our environment (CUDA 11.8). Install the PyTorch build that matches your local CUDA version. On the first run, PyTorch automatically downloads the ImageNet VGG-16 weights used by LPIPS.
 
-Create a `weights/` directory at the repository root and place `flaicnet_iddaw.pth` and `flaicnet_ranus.pth` there. Download both files from the [review release](https://github.com/Sajjan-Sam/FLAIC-Net/releases/tag/review-v1). If you are using the submission archive, the files are already included under `FLAIC-Net/weights/`. Both store the final-epoch (epoch 200) EMA weights reported in the paper. Obtain the datasets separately using the instructions below.
+Create a `weights/` directory at the repository root and place `flaicnet_iddaw.pth` and `flaicnet_ranus.pth` there. Both files are included in the submission archive under `FLAIC-Net/weights/`. Both store the final-epoch (epoch 200) EMA weights reported in the paper. Obtain the datasets separately using the instructions below.
 
 ## Datasets and Folder Preparation
 
